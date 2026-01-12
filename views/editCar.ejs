@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= car.name %></title>
+</head>
+<body>
+    <%- include('./nav') %>
+    <h1><%= car.name %></h1>
+
+    <p><strong>Car Name: </strong><%= car.name %></p>
+    <p><strong>Car Type: </strong><%= car.category.name %></p>
+    <p><strong>Car Make: </strong><%= car.carMake %></p>
+    <p><strong>Manufacture Year: </strong><%= car.manufactureYear %></p>
+    <form action="/cars/<%= car._id %>/edit" method="post">
+        <label for="priceRange"><strong>Price Range: </strong></label>
+        <input type="text" name="priceRange" id="priceRange" value="<%= car.priceRange %>">
+        <button type="submit">Update Price Range</button>
+    </form>
+</body>
+</html>

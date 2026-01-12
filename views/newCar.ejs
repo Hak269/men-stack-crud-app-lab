@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Car</title>
+</head>
+<body>
+    <%- include('./nav') %>
+    <h1>Add New Car</h1>
+    <form action="/cars/create" method="post">
+        <label for="name">Car Name: </label>
+        <input type="text" name="name" id="name">
+        <label for="category">Car Type: </label>
+        <select name="category" id="category">
+            <% Categories.forEach(category => { %>
+                <option value="<%= category._id %>"><%= category.name %></option>
+            <% }); %>
+        </select>
+        <label for="carMake">Car Make: </label>
+        <input type="text" name="carMake" id="carMake">
+        <label for="manufactureYear">Manufacture Year: </label>
+        <input type="text" name="manufactureYear" id="manufactureYear">
+        <label for="priceRange">Price Range: </label>
+        <input type="text" name="priceRange" id="priceRange">
+        <button type="submit">submit</button>
+    </form>
+</body>
+</html>

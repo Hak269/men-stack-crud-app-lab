@@ -13,9 +13,13 @@
         <input type="text" name="name" id="name">
         <label for="category">Car Type: </label>
         <select name="category" id="category">
-            <% Categories.forEach(category => { %>
-                <option value="<%= category._id %>"><%= category.name %></option>
-            <% }); %>
+<!--             <% //Categories.forEach(category => { %>
+                <option value="<%= //category._id %>"><%= //category.name %></option>
+            <% //}); %> -->
+
+            <option value="SUV">SUV</option>
+            <option value="Sedan">Sedan</option>
+            <option value="Sport">Sport</option>
         </select>
         <label for="carMake">Car Make: </label>
         <input type="text" name="carMake" id="carMake">

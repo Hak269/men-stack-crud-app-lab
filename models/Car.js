@@ -2,10 +2,10 @@ const mongoose = require('mongoose')
 
 const carsSchema = mongoose.Schema({
     name: { type: String},
-    category: {
+    category: String,/* {
         type: mongoose.Schema.Types.ObjectId,
         ref: 'Category'
-    },
+    } */
     manufactureYear: Number,
     priceRange: String,
     carMake: {
